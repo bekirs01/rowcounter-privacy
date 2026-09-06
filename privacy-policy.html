@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>RowCounter Privacy Policy</title>
+  <style>
+    :root {
+      --ivory: #f4efe6;
+      --paper: #fffaf3;
+      --ink: #3a332c;
+      --muted: #6d645b;
+      --sage: #6e7f6a;
+      --line: #ddd4c8;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2.25rem 1.25rem 4rem;
+    }
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1.75rem 1.35rem 2rem;
+    }
+    h1 {
+      font-size: 1.7rem;
+      line-height: 1.2;
+      margin: 0 0 0.4rem;
+      letter-spacing: -0.02em;
+    }
+    .lede, .updated {
+      color: var(--muted);
+      margin: 0;
+    }
+    .updated { margin-top: 0.35rem; font-size: 0.92rem; }
+    h2 {
+      font-size: 1.12rem;
+      margin: 1.7rem 0 0.55rem;
+      color: var(--sage);
+    }
+    p, li { font-size: 1rem; }
+    p { margin: 0.7rem 0; }
+    ul { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
+    li { margin: 0.28rem 0; }
+    a { color: var(--sage); }
+    @media (min-width: 640px) {
+      main { padding: 3rem 1.5rem 5rem; }
+      .sheet { padding: 2.4rem 2.2rem 2.6rem; }
+      h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="sheet">
+      <h1>RowCounter Privacy Policy</h1>
+      <p class="lede">This policy describes how the RowCounter iPhone and Apple Watch apps handle information.</p>
+      <p class="updated">Effective date: 6 September 2026</p>
+
+      <h2>Summary</h2>
+      <p>RowCounter is an offline-first knitting and crochet row counter. It does not require an account or login. Project information stays on the devices you use. The developer does not operate a cloud database, analytics SDK, advertising network, or tracking system for this app.</p>
+
+      <h2>Who this policy covers</h2>
+      <p>This policy applies to the RowCounter iPhone app and the RowCounter Apple Watch app. It describes the developer’s handling of information in those apps. It does not replace Apple’s privacy practices for the App Store, Apple Account, StoreKit, WatchConnectivity, or the device operating system.</p>
+
+      <h2>Information stored on your devices</h2>
+      <p>RowCounter stores information locally so the app can count rows and keep your projects. Depending on how you use the app, this may include:</p>
+      <ul>
+        <li>project names and settings, such as craft type, row or round counting, starting count, current count, optional target, tool size, and yarn notes</li>
+        <li>project status such as active or completed, and related timestamps</li>
+        <li>which project is currently active</li>
+        <li>app preferences, such as craft preference, onboarding completion, sound, and haptics</li>
+        <li>a random local device identifier used only to coordinate iPhone and Apple Watch project sync</li>
+        <li>a local Premium entitlement cache used to restore the last verified purchase state on launch, such as product identifier, access state, and validity window</li>
+      </ul>
+      <p>This information is stored in local app files and on-device preferences (including UserDefaults). The developer does not receive a copy of your project list through a RowCounter server.</p>
+
+      <h2>Accounts and identity</h2>
+      <p>RowCounter does not create user accounts. It does not ask you to sign in. It does not collect your name, email address, or payment-card details inside the app.</p>
+
+      <h2>iPhone and Apple Watch synchronization</h2>
+      <p>If you use RowCounter on a paired iPhone and Apple Watch, the apps may exchange project information and a verified Premium access snapshot using Apple WatchConnectivity. That exchange happens through Apple’s device-pairing channel between your paired devices. It is not CloudKit. It is not a developer-operated backend. It is not a third-party project database.</p>
+      <p>A device that is not paired, not reachable, or does not have the app installed will not receive that local sync traffic.</p>
+
+      <h2>Purchases</h2>
+      <p>Optional RowCounter Premium purchases are processed by Apple through StoreKit. Current in-app purchase options are Monthly, Yearly, and Lifetime. Purchases are offered on iPhone. The Watch app does not include purchase or restore interface.</p>
+      <p>Apple processes payment. RowCounter does not receive your payment-card number, billing address, or Apple Account password. Apple may keep purchase and subscription records under Apple’s own policies. RowCounter reads StoreKit entitlements on the device to unlock Premium features and may store a local copy of that entitlement state. A compact entitlement snapshot may also be sent to a paired Apple Watch over WatchConnectivity so the Watch app can reflect the same access.</p>
+      <p>Subscription management, billing questions, refunds, and Apple Account payment methods are handled by Apple.</p>
+
+      <h2>Tracking, analytics, and advertising</h2>
+      <p>RowCounter does not use a third-party analytics SDK. It does not include advertising. It does not use the App Tracking Transparency framework to track you across other companies’ apps or websites. The app’s privacy manifests set tracking to false.</p>
+      <p>The app may write ordinary on-device logs that remain on your device unless you choose to share them, for example when reporting a problem.</p>
+
+      <h2>What RowCounter does not do</h2>
+      <ul>
+        <li>no CloudKit container for project data</li>
+        <li>no developer backend or remote project database</li>
+        <li>no analytics SDK</li>
+        <li>no advertising</li>
+        <li>no sale of personal information by RowCounter, because RowCounter does not operate a service that collects your project data for that purpose</li>
+      </ul>
+
+      <h2>Retention and deletion</h2>
+      <p>Local project and preference data remains on a device until you remove it or remove the app.</p>
+      <ul>
+        <li>Deleting a project in RowCounter removes that project from the local store on that device. If the other paired device is still using the app, later WatchConnectivity sync may also remove it there.</li>
+        <li>Deleting the RowCounter app from a device deletes the local RowCounter files and preferences on that device.</li>
+        <li>Deleting the app from one device does not by itself erase data that still exists on a paired device until you delete the data or the app there.</li>
+      </ul>
+      <p>Apple purchase and subscription records are retained by Apple according to Apple’s policies. Uninstalling RowCounter does not cancel an Apple subscription. Manage or cancel subscriptions in your Apple Account subscription settings.</p>
+      <p>The developer cannot remotely delete local project data from your devices, because that data is not stored on a RowCounter server.</p>
+
+      <h2>Children</h2>
+      <p>RowCounter is a general craft utility. It is not directed at children and does not knowingly collect personal information from children through a RowCounter account or backend, because it has neither.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the updated text will be posted at this page with a new effective date. Continued use of RowCounter after an update means you are using the app under the posted policy.</p>
+
+      <h2>Contact</h2>
+      <p>For privacy questions about RowCounter, contact the developer through the RowCounter product page on the App Store once the app is listed, using the support contact published there.</p>
+      <p>This page describes current app behavior as of the effective date. It is not legal advice and does not create extra contractual promises beyond what the app actually does.</p>
+    </article>
+  </main>
+</body>
+</html>
