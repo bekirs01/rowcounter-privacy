@@ -6,60 +6,26 @@
   <meta name="color-scheme" content="light">
   <title>RowCounter Privacy Policy</title>
   <style>
-    :root {
-      --ivory: #f4efe6;
-      --paper: #fffaf3;
-      --ink: #3a332c;
-      --muted: #6d645b;
-      --sage: #6e7f6a;
-      --line: #ddd4c8;
-    }
+    :root { --ivory: #f3f0e9; --paper: #fffdf9; --ink: #2f3a31; --body: #454b45; --muted: #667066; --sage: #4c5f4b; --stitch: #b9c6b4; --rose: #b98079; }
     * { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: var(--ivory);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      line-height: 1.55;
-    }
-    main {
-      max-width: 42rem;
-      margin: 0 auto;
-      padding: 2.25rem 1.25rem 4rem;
-    }
-    .sheet {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 1.75rem 1.35rem 2rem;
-    }
-    h1 {
-      font-size: 1.7rem;
-      line-height: 1.2;
-      margin: 0 0 0.4rem;
-      letter-spacing: -0.02em;
-    }
-    .lede, .updated {
-      color: var(--muted);
-      margin: 0;
-    }
-    .updated { margin-top: 0.35rem; font-size: 0.92rem; }
-    h2 {
-      font-size: 1.12rem;
-      margin: 1.7rem 0 0.55rem;
-      color: var(--sage);
-    }
+    html, body { margin: 0; padding: 0; background: var(--ivory); color: var(--body); line-height: 1.6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+    main { max-width: 44rem; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+    .sheet { position: relative; background: var(--paper); border-radius: 26px; padding: 2.4rem 1.5rem 2.2rem;
+      box-shadow: 0 1px 2px rgba(47,58,49,.06), 0 14px 36px rgba(47,58,49,.09); }
+    .sheet::before { content: ""; position: absolute; inset: 9px; border: 1.5px dashed var(--stitch); border-radius: 18px; pointer-events: none; }
+    h1, h2 { font-family: "New York", ui-serif, Georgia, serif; color: var(--ink); font-weight: 600; }
+    h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 .6rem; text-align: center; }
+    .lede, .updated { color: var(--muted); margin: 0; text-align: center; }
+    .updated { margin-top: .4rem; font-size: .92rem; }
+    h2 { font-size: 1.22rem; margin: 2rem 0 .5rem; }
     p, li { font-size: 1rem; }
-    p { margin: 0.7rem 0; }
-    ul { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
-    li { margin: 0.28rem 0; }
-    a { color: var(--sage); }
-    @media (min-width: 640px) {
-      main { padding: 3rem 1.5rem 5rem; }
-      .sheet { padding: 2.4rem 2.2rem 2.6rem; }
-      h1 { font-size: 2rem; }
-    }
+    p { margin: .7rem 0; }
+    ul { margin: .4rem 0 .8rem; padding-left: 1.15rem; }
+    li { margin: .4rem 0; }
+    li::marker { color: var(--rose); }
+    a { color: var(--sage); font-weight: 600; }
+    @media (min-width: 640px) { main { padding: 3rem 1.5rem 5rem; } .sheet { padding: 3.2rem 3.2rem 3rem; } h1 { font-size: 2.3rem; } }
   </style>
 </head>
 <body>
@@ -67,7 +33,7 @@
     <article class="sheet">
       <h1>RowCounter Privacy Policy</h1>
       <p class="lede">This policy describes how the RowCounter iPhone and Apple Watch apps handle information.</p>
-      <p class="updated">Effective date: 6 September 2026</p>
+      <p class="updated">Effective date: 25 December 2026</p>
 
       <h2>Summary</h2>
       <p>RowCounter is an offline-first knitting and crochet row counter. It does not require an account or login. Project information stays on the devices you use. The developer does not operate a cloud database, analytics SDK, advertising network, or tracking system for this app.</p>
@@ -78,14 +44,17 @@
       <h2>Information stored on your devices</h2>
       <p>RowCounter stores information locally so the app can count rows and keep your projects. Depending on how you use the app, this may include:</p>
       <ul>
-        <li>project names and settings, such as craft type, row or round counting, starting count, current count, optional target, tool size, and yarn notes</li>
-        <li>project status such as active or completed, and related timestamps</li>
+        <li>project names and settings, such as craft type, row or round counting, starting count, current count, optional target, tool size, yarn, project notes, pattern repeats, extra counters, and row reminders</li>
+        <li>optional project cover photos you choose with the system photo picker. Those photos are resized on the iPhone, stored on your devices, and may be copied to your paired Apple Watch over WatchConnectivity. They are not uploaded to a RowCounter server</li>
+        <li>a project you have filled in but not created yet, including its photo, kept on the iPhone until it is created or discarded</li>
+        <li>project status such as active or completed, related timestamps, and counting sessions (start time, end time, and rows) used to show time and pace</li>
         <li>which project is currently active</li>
         <li>app preferences, such as craft preference, onboarding completion, sound, and haptics</li>
         <li>a random local device identifier used only to coordinate iPhone and Apple Watch project sync</li>
         <li>a local Premium entitlement cache used to restore the last verified purchase state on launch, such as product identifier, access state, and validity window</li>
       </ul>
       <p>This information is stored in local app files and on-device preferences (including UserDefaults). The developer does not receive a copy of your project list through a RowCounter server.</p>
+      <p>If you allow notifications and ask to be reminded about a free trial, the app schedules one local notification on your iPhone before the trial ends; it is created on the device and nothing is sent to a server.</p>
 
       <h2>Accounts and identity</h2>
       <p>RowCounter does not create user accounts. It does not ask you to sign in. It does not collect your name, email address, or payment-card details inside the app.</p>
@@ -95,7 +64,7 @@
       <p>A device that is not paired, not reachable, or does not have the app installed will not receive that local sync traffic.</p>
 
       <h2>Purchases</h2>
-      <p>RowCounter Premium is required to use the app. Purchases are processed by Apple through StoreKit. Current in-app purchase options are Monthly, Yearly, and Lifetime. Purchases are offered on iPhone. The Watch app does not include purchase or restore interface.</p>
+      <p>RowCounter is free to download and explore, including one sample project you can count in. Creating, counting and editing your own projects needs RowCounter Premium. Eligible new subscribers get a 7-day free trial with the monthly and yearly plans. When Premium ends, your projects stay on your devices and remain visible; counting and editing pause until Premium is active again. Purchases are processed by Apple through StoreKit. Current in-app purchase options are Monthly, Yearly, and Lifetime. Purchases are offered on iPhone. The Watch app does not include purchase or restore interface.</p>
       <p>Apple processes payment. RowCounter does not receive your payment-card number, billing address, or Apple Account password. Apple may keep purchase and subscription records under Apple’s own policies. RowCounter reads StoreKit entitlements on the device to unlock Premium features and may store a local copy of that entitlement state. A compact entitlement snapshot may also be sent to a paired Apple Watch over WatchConnectivity so the Watch app can reflect the same access.</p>
       <p>Subscription management, billing questions, refunds, and Apple Account payment methods are handled by Apple.</p>
 
@@ -129,7 +98,7 @@
       <p>If this policy changes, the updated text will be posted at this page with a new effective date. Continued use of RowCounter after an update means you are using the app under the posted policy.</p>
 
       <h2>Contact</h2>
-      <p>For privacy questions about RowCounter, contact the developer through the RowCounter product page on the App Store once the app is listed, using the support contact published there.</p>
+      <p>For privacy questions about RowCounter, write to <a href="mailto:bekirsucikaran000@gmail.com">bekirsucikaran000@gmail.com</a>.</p>
       <p>This page describes current app behavior as of the effective date. It is not legal advice and does not create extra contractual promises beyond what the app actually does.</p>
     </article>
   </main>
